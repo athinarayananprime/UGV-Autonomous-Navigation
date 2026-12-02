@@ -11,7 +11,7 @@ import random
 #   R     = reset simulation
 #   P     = pause/resume
 #   ESC   = quit
-#
+#-------------------------------------------------------------
 # The L-shaped dynamic obstacle moves automatically.
 # When it interferes with the planned route, the UGV replans.
 #
