@@ -9,7 +9,7 @@ import random
 # ------------------------------------------------------------
 # Controls:
 #   R     = reset simulation
-#   P     = pause/resume
+#   P     = pause/resumee
 #   ESC   = quit
 #-------------------------------------------------------------
 # The L-shaped dynamic obstacle moves automatically.
